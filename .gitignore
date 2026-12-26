@@ -1,0 +1,30 @@
+# Simulation output
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.out
+*.log
+
+# Build / temporary
+build/
+tmp/
+*.tmp
+*.bak
+
+# Editor / tooling
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Vivado / FPGA-generated
+*.jou
+*.str
+*.dcp
+*.bit
+*.rpt
+.Xil/
+xsim.dir/
+*.cache/
